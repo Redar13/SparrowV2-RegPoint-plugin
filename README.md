@@ -25,4 +25,6 @@ We have a scene with character animations, we need to set the position of each a
 ## How to install
 
 Install the file [Sparrow-v2-reg-point.plugin.jsfl](./Sparrow-v2-reg-point.plugin.jsfl) into the folder:
+
 `[Animate/Flash folder]/Common/Configuration/Sprite Sheet Plugins`
+
